@@ -39,7 +39,6 @@ vignettes/*.pdf
 # R Environment Variables
 .Renviron
 
-
 # translation temp files
 po/*~
 
@@ -60,7 +59,7 @@ rsconnect/
 .DS_Store
 
 # Large images
-images/
+#images/
 .DS_Store
 .DS_Store
 .DS_Store
