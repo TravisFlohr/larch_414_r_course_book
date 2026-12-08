@@ -5,6 +5,6 @@ All relevant course dates and critical milestones or submissions are outlined in
 **Legend**
 L - Lecture, I - Introduction, C - Desk crit, class discussion, or formal presentation, S - Submission, and W - Work time.
 
-{=html}
+```{=html}
 <iframe src="https://calendar.google.com/calendar/embed?src=d16a6173660bb5c0d43279486f9b976939bafec68e877af6fee4daa924ae1141%40group.calendar.google.com&ctz=America%2FNew_York" style="border:solid 1px #777" width="800" height="600" frameborder="0" scrolling="yes"></iframe>
-
+```
